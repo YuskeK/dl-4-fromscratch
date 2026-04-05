@@ -1,13 +1,16 @@
 [project]
-name = "template-eda"
+name = "dl-4-fromscratch"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "dezero>=0.0.13",
+    "gymnasium[classic-control]>=1.2.3",
     "jupyter>=1.1.1",
     "matplotlib>=3.10.8",
     "matplotlib-fontja>=1.1.0",
+    "numpy>=2.4.4",
     "openpyxl>=3.1.5",
     "pandas>=3.0.0",
     "plotly>=6.5.2",

@@ -1,8 +1,5 @@
 # 環境構築
-* レポジトリダウンロード。git clone https://github.com/YuskeK/template-eda.git my_project
-  * プロジェクトテンプレートで使用してもいいが、手元で使うぐらいがメインなのでフォルダ名を変更するぐらいで基本OK
 * このプロジェクトではuvを使用. `uv sync`でパッケージインストール可能
-* pyprojectのnameを変更する
 
 # notebookのhtmlへの変換
 * plotlyを使うなら以下も追加
